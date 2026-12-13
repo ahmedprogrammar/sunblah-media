@@ -1,0 +1,33 @@
+<!DOCTYPE html><html dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{font-family:C;font-weight:700;src:url(fonts/cairo-arabic-700-normal.woff2)}
+@font-face{font-family:C;font-weight:800;src:url(fonts/cairo-arabic-800-normal.woff2)}
+@font-face{font-family:C;font-weight:900;src:url(fonts/cairo-arabic-900-normal.woff2)}
+@font-face{font-family:C;font-weight:800;src:url(fonts/cairo-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2013}
+@font-face{font-family:L;src:url(fonts/lalezar-arabic-400-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:C,sans-serif;position:relative}
+.bg{position:absolute;inset:0;background:url(bg/{{bg}}) center/cover}
+.shade{position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient({{shade}},rgba(0,0,0,0))}
+.shadeb{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.35))}
+.logo{position:absolute;left:34px;top:30px;width:245px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+.head{position:absolute;right:52px;top:40px;text-align:right;{{panel}}}
+.kick{display:inline-block;background:#c8161d;color:#fff;font-weight:800;font-size:31px;padding:6px 28px 10px;border-radius:40px;box-shadow:0 5px 0 #8a0d12}
+.h1{font-family:L;font-size:{{s1}}px;line-height:1.05;color:{{c1}};margin-top:18px;-webkit-text-stroke:0;text-shadow:0 6px 0 {{st}},0 10px 22px rgba(0,0,0,.25)}
+.h2{font-family:L;font-size:{{s2}}px;line-height:1.05;color:{{c2}};text-shadow:0 6px 0 {{st}},0 10px 22px rgba(0,0,0,.25)}
+.sub{display:inline-block;margin-top:22px;background:#fff8e7;border:4px solid #e9b949;color:#3b2412;font-weight:800;font-size:33px;padding:10px 30px 14px;border-radius:44px}
+.cards{position:absolute;left:32px;right:32px;bottom:32px;display:flex;gap:22px}
+.card{flex:1;background:rgba(255,248,231,.96);border:3px solid #e9b949;border-radius:26px;padding:50px 22px 18px;position:relative;height:186px}
+.card h4{position:absolute;top:-22px;right:24px;background:#c8161d;color:#fff;font-weight:800;font-size:25px;padding:2px 18px 6px;border-radius:12px}
+.row{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;color:#3b2412;line-height:1.5;margin-bottom:10px}
+.ic{flex:0 0 34px;height:34px;border-radius:50%;background:#e9b949;display:flex;align-items:center;justify-content:center;font-size:17px}
+.ph{color:#c8161d;font-weight:800;font-size:21px;direction:ltr}
+.num{position:absolute;width:90px;height:90px;border-radius:50%;background:#c8161d;color:#fff;font-weight:900;font-size:54px;display:flex;align-items:center;justify-content:center;border:5px solid #fff}
+</style></head><body>
+<div class="bg"></div><div class="shade"></div><div class="shadeb"></div>
+<img class="logo" src="../brand/logo.png">
+<div class="head"><div class="kick">{{kick}}</div><div class="h1">{{h1}}</div><div class="h2">{{h2}}</div><div><div class="sub">{{sub}}</div></div></div>
+{{extra}}
+<div class="cards">
+<div class="card"><h4>شركة أرض السنبلة الذهبية</h4><div class="row"><span class="ic">📍</span>الناصرية – الواحة، قرب مصفى نفط ذي قار</div><div class="row"><span class="ic">📞</span><span class="ph">07801392063 – 07706848008</span></div></div>
+<div class="card"><h4>المعجنات</h4><div class="row"><span class="ic">📍</span>الناصرية – فلكة السماوة، مجاور مستشفى الأسنان</div><div class="row"><span class="ic">📞</span><span class="ph">07801080100 – 07801080200</span></div></div>
+</div></body></html>
